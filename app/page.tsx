@@ -204,7 +204,7 @@ export default function Home() {
         <div className="section-heading" data-reveal="section">
           <p className="eyebrow">Selected work</p>
           <h2>Products, websites, and the thinking behind them.</h2>
-          <p className="section-count">(08 selected projects)</p>
+          <p className="section-count">(09 selected projects)</p>
         </div>
 
         <article className="product-feature" data-reveal="section">
@@ -282,6 +282,44 @@ export default function Home() {
             />
             <span className="project-number">02 / Independent case study</span>
           </a>
+        </article>
+
+        <article className="product-feature product-feature--josh" data-reveal="section">
+          <a
+            aria-label="View the Josh Riessen portfolio case study"
+            className="product-visual product-visual--josh"
+            href="/work/josh-riessen/"
+          >
+            <Image
+              src="/projects/josh-riessen/launched-homepage.jpg"
+              alt="Josh Riessen’s launched dark portfolio homepage with oversized Fashion, Art, Creative, About, and Contact headings"
+              width={1280}
+              height={720}
+              loading="lazy"
+              unoptimized
+            />
+            <span className="project-number">03 / Collaborative website</span>
+          </a>
+
+          <div className="product-copy">
+            <p className="project-category">Web design · React · Responsive implementation</p>
+            <h3>Josh Riessen</h3>
+            <p className="product-lead">One expressive index for a multidisciplinary creative.</p>
+            <p>
+              A collaborative portfolio spanning fashion, graphic art, and creative
+              direction. I developed the first design system, then translated Josh’s
+              stronger Version 2 art and layout direction into a responsive, accessible,
+              mixed-media website.
+            </p>
+            <ul className="project-tags" aria-label="Josh Riessen portfolio capabilities">
+              <li>Web design</li>
+              <li>Front-end development</li>
+              <li>Interaction systems</li>
+            </ul>
+            <a href="/work/josh-riessen/">
+              View the case study <Arrow diagonal />
+            </a>
+          </div>
         </article>
 
         <div className="client-intro" data-reveal="section">

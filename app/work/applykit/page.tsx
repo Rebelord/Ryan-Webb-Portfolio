@@ -333,7 +333,7 @@ export default function ApplyKitCaseStudy() {
           </div>
         </section>
 
-        <section className="case-section case-section--acid">
+        <section className="case-section case-section--reflection">
           <div className="section-shell case-closing" data-reveal="section">
             <div>
               <p className="eyebrow">Reflection</p>

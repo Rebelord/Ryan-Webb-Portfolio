@@ -287,7 +287,7 @@ export default function TheChosenQuestCaseStudy() {
           </div>
         </section>
 
-        <section className="case-section case-section--acid">
+        <section className="case-section case-section--reflection">
           <div className="section-shell case-closing" data-reveal="section">
             <div>
               <p className="eyebrow">Reflection</p>
@@ -321,10 +321,10 @@ export default function TheChosenQuestCaseStudy() {
 
       <NextProject
         eyebrow="Continue exploring"
-        href="/work/applykit/"
-        summary="A private, local-first macOS product designed to make job-search decisions calmer, clearer, and easier to act on."
-        title="ApplyKit"
-        tone="blue"
+        href="/work/josh-riessen/"
+        summary="A collaborative portfolio connecting Josh Riessen’s visual direction with responsive, accessible front-end implementation."
+        title="Josh Riessen"
+        tone="ink"
       />
 
       <footer className="site-footer section-shell">
