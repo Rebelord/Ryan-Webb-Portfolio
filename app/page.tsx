@@ -246,6 +246,22 @@ export default function Home() {
         </article>
 
         <article className="product-feature product-feature--quest" data-reveal="section">
+          <a
+            aria-label="View The Chosen Quest case study"
+            className="product-visual product-visual--quest"
+            href="/work/the-chosen-quest/"
+          >
+            <Image
+              src="/projects/the-chosen-quest/character-creation.webp"
+              alt="The Chosen Quest character creation interface showing race, class, Combat Path, portrait, statistics, and equipment choices"
+              width={800}
+              height={500}
+              loading="lazy"
+              unoptimized
+            />
+            <span className="project-number">02 / Independent case study</span>
+          </a>
+
           <div className="product-copy">
             <p className="project-category">Product design · Java · AI-assisted development</p>
             <h3>The Chosen Quest</h3>
@@ -266,22 +282,6 @@ export default function Home() {
               View the case study <Arrow diagonal />
             </a>
           </div>
-
-          <a
-            aria-label="View The Chosen Quest case study"
-            className="product-visual product-visual--quest"
-            href="/work/the-chosen-quest/"
-          >
-            <Image
-              src="/projects/the-chosen-quest/character-creation.webp"
-              alt="The Chosen Quest character creation interface showing race, class, Combat Path, portrait, statistics, and equipment choices"
-              width={800}
-              height={500}
-              loading="lazy"
-              unoptimized
-            />
-            <span className="project-number">02 / Independent case study</span>
-          </a>
         </article>
 
         <article className="product-feature product-feature--josh" data-reveal="section">

@@ -830,12 +830,14 @@ h1 em, h2 em {
 
 .product-feature {
   display: grid;
+  grid-template-areas: 'visual copy';
   grid-template-columns: minmax(0, 1.35fr) minmax(330px, 0.65fr);
   gap: clamp(44px, 7vw, 100px);
   padding: 48px 0 96px;
   border-top: 1px solid var(--line);
 }
 .product-visual {
+  grid-area: visual;
   position: relative;
   display: flex;
   align-items: center;
@@ -864,6 +866,7 @@ h1 em, h2 em {
   box-shadow: none;
 }
 .product-feature--quest {
+  grid-template-areas: 'copy visual';
   grid-template-columns: minmax(330px, 0.65fr) minmax(0, 1.35fr);
   padding-top: 96px;
 }
@@ -888,6 +891,7 @@ h1 em, h2 em {
   font-style: italic;
 }
 .product-copy {
+  grid-area: copy;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -1687,7 +1691,11 @@ h1 em, h2 em {
   .practice-list article { grid-template-columns: 0.7fr 1.3fr; }
   .section-heading h2 { max-width: 700px; }
   .section-count { display: none; }
-  .product-feature, .product-feature--quest { grid-template-columns: 1fr; gap: 40px; }
+  .product-feature, .product-feature--quest {
+    grid-template-areas: 'visual' 'copy';
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
   .product-copy { padding: 0 0 20px; }
   .client-grid { grid-template-columns: repeat(2, 1fr); }
   .archive-browser { height: 520px; }
