@@ -1383,11 +1383,6 @@ h1 em, h2 em {
 }
 .josh-media { background: #121211; }
 .josh-gallery figure { background: #121211; }
-.case-actions {
-  margin: 16px 0 0;
-  margin-inline-start: var(--case-copy-offset);
-}
-.case-section--ink .case-actions .text-link { color: var(--inverse-text); }
 
 .about-intro {
   display: grid;

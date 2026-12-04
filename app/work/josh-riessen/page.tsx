@@ -156,16 +156,6 @@ export default function JoshRiessenCaseStudy() {
                 direct URLs preserve enough state for a specific project to be shared.
               </p>
             </div>
-            <div className="case-actions">
-              <a
-                className="text-link"
-                href="https://www.figma.com/design/bA4IYMEynEYwceiyp41oNG"
-                target="_blank"
-                rel="noreferrer"
-              >
-                View the Version 1 explorations in Figma <Arrow diagonal />
-              </a>
-            </div>
           </div>
         </section>
 
