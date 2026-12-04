@@ -69,7 +69,7 @@ export default function RevealOnScroll() {
       if (!(origin instanceof Element)) return;
 
       const anchor = origin.closest<HTMLAnchorElement>('a[href]');
-      if (!anchor || anchor.target || anchor.hasAttribute('download')) return;
+      if (!anchor || anchor.target || anchor.hasAttribute('download') || anchor.classList.contains('skip-link')) return;
 
       const destination = new URL(anchor.href, window.location.href);
       if (destination.origin !== window.location.origin || !destination.hash) return;

@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import Script from 'next/script';
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 
 type ConsentPreference = 'allowed' | 'declined';
 type ClarityWindow = Window & {
@@ -14,6 +14,18 @@ const consentStorageKey = 'ryan-webb-analytics-consent';
 export default function AnalyticsConsent() {
   const [preference, setPreference] = useState<ConsentPreference | null>();
   const [isOpen, setIsOpen] = useState(false);
+  const banner = useRef<HTMLElement>(null);
+  const trigger = useRef<HTMLButtonElement>(null);
+  const returnFocus = useRef(false);
+
+  useEffect(() => {
+    if (isOpen) {
+      banner.current?.focus();
+    } else if (returnFocus.current) {
+      trigger.current?.focus({ preventScroll: true });
+      returnFocus.current = false;
+    }
+  }, [isOpen]);
 
   useEffect(() => {
     const initializePreference = window.setTimeout(() => {
@@ -31,6 +43,7 @@ export default function AnalyticsConsent() {
   function savePreference(nextPreference: ConsentPreference) {
     window.localStorage.setItem(consentStorageKey, nextPreference);
     setPreference(nextPreference);
+    returnFocus.current = isOpen;
     setIsOpen(false);
 
     const clarity = (window as ClarityWindow).clarity;
@@ -78,7 +91,18 @@ export default function AnalyticsConsent() {
       ) : null}
 
       {showBanner ? (
-        <aside className="analytics-consent" aria-label="Analytics preferences">
+        <aside
+          className="analytics-consent"
+          id="analytics-consent"
+          aria-label="Analytics preferences"
+          ref={banner}
+          tabIndex={-1}
+          onKeyDown={(event) => {
+            if (event.key !== 'Escape' || !isOpen) return;
+            returnFocus.current = true;
+            setIsOpen(false);
+          }}
+        >
           <div className="analytics-consent-copy">
             <p className="analytics-consent-label">Site analytics</p>
             <p>
@@ -102,14 +126,22 @@ export default function AnalyticsConsent() {
         </aside>
       ) : null}
 
-      {preference !== undefined && preference !== null && !isOpen ? (
-        <button
-          className="analytics-preferences-trigger"
-          type="button"
-          onClick={() => setIsOpen(true)}
-        >
-          Analytics preferences
-        </button>
+      {preference !== undefined && preference !== null ? (
+        <footer className="analytics-footer section-shell" aria-label="Site preferences">
+          <button
+            className="analytics-preferences-trigger"
+            type="button"
+            ref={trigger}
+            aria-expanded={isOpen}
+            aria-controls={isOpen ? 'analytics-consent' : undefined}
+            onClick={() => {
+              returnFocus.current = isOpen;
+              setIsOpen(!isOpen);
+            }}
+          >
+            Analytics preferences
+          </button>
+        </footer>
       ) : null}
     </>
   );

@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import Image from 'next/image';
+import ResponsiveImage, { imageSizes } from '../../responsive-image';
 import Link from 'next/link';
 import ThemeToggle from '../../theme-toggle';
 import NextProject from '../next-project';
@@ -14,14 +14,14 @@ export const metadata: Metadata = {
     description:
       'A collaborative portfolio project connecting art direction, responsive design, and front-end implementation.',
     url: '/work/josh-riessen/',
-    images: ['/projects/josh-riessen/launched-homepage.jpg'],
+    images: [{ url: '/generated/social/josh-riessen.jpg', width: 1200, height: 630, alt: 'Josh Riessen portfolio homepage' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Josh Riessen Portfolio Case Study | Ryan Webb',
     description:
       'A collaborative portfolio project connecting art direction, responsive design, and front-end implementation.',
-    images: ['/projects/josh-riessen/launched-homepage.jpg'],
+    images: ['/generated/social/josh-riessen.jpg'],
   },
 };
 
@@ -71,7 +71,7 @@ export default function JoshRiessenCaseStudy() {
         </div>
       </header>
 
-      <article>
+      <article id="main-content" tabIndex={-1}>
         <header className="case-hero section-shell">
           <p className="case-label">Collaborative portfolio website</p>
           <div className="case-hero-grid">
@@ -100,13 +100,13 @@ export default function JoshRiessenCaseStudy() {
           </dl>
 
           <figure className="case-hero-media josh-media">
-            <Image
+            <ResponsiveImage
               src="/projects/josh-riessen/launched-homepage.jpg"
               alt="Josh Riessen’s launched dark portfolio homepage with oversized Fashion, Art, Creative, About, and Contact headings"
               width={1280}
               height={720}
               priority
-              unoptimized
+              sizes={imageSizes.hero}
             />
             <figcaption>The launched Version 2 organizes Josh’s disciplines as one closely stacked, interactive typographic index.</figcaption>
           </figure>
@@ -179,12 +179,12 @@ export default function JoshRiessenCaseStudy() {
             </div>
           </div>
           <figure className="case-media josh-media">
-            <Image
+            <ResponsiveImage
               src="/projects/josh-riessen/launched-homepage.jpg"
               alt="The responsive typographic index used for Josh Riessen’s launched portfolio"
               width={1280}
               height={720}
-              unoptimized
+              sizes={imageSizes.decision}
             />
             <figcaption>CSS-owned viewport fitting keeps the complete title and annotation compositions readable before hydration.</figcaption>
           </figure>
@@ -212,32 +212,32 @@ export default function JoshRiessenCaseStudy() {
           </div>
           <div className="case-gallery josh-gallery" data-reveal="stagger">
             <figure>
-              <Image
+              <ResponsiveImage
                 src="/projects/josh-riessen/art-detail.webp"
                 alt="Graphic artwork featuring oversized lettering and a stylized green fish"
                 width={951}
                 height={789}
-                unoptimized
+                sizes={imageSizes.gallery}
               />
               <figcaption>Josh’s supplied artwork remains the focus; the interface stays visually quiet.</figcaption>
             </figure>
             <figure>
-              <Image
+              <ResponsiveImage
                 src="/projects/josh-riessen/thank-you-campaign.webp"
                 alt="Colorful mixed-media mural from Josh Riessen’s Thank You campaign work"
                 width={960}
                 height={778}
-                unoptimized
+                sizes={imageSizes.gallery}
               />
               <figcaption>Still from the Thank You campaign video, featured in Josh’s live gallery.</figcaption>
             </figure>
             <figure className="gallery-tall">
-              <Image
+              <ResponsiveImage
                 src="/projects/josh-riessen/grizzly-detail.webp"
                 alt="Close-up apparel detail featuring a turquoise Grizzly bear mark"
                 width={640}
                 height={618}
-                unoptimized
+                sizes={imageSizes.tall}
               />
               <figcaption>Fashion imagery retains its original proportion rather than being forced into uniform cards.</figcaption>
             </figure>

@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import Image from 'next/image';
+import ResponsiveImage, { imageSizes } from '../../responsive-image';
 import Link from 'next/link';
 import ThemeToggle from '../../theme-toggle';
 import NextProject from '../next-project';
@@ -14,14 +14,14 @@ export const metadata: Metadata = {
     description:
       'A human-directed, AI-assisted redesign spanning gameplay systems, interface design, testing, and release preparation.',
     url: '/work/the-chosen-quest/',
-    images: ['/projects/the-chosen-quest/title-screen.webp'],
+    images: [{ url: '/generated/social/the-chosen-quest.jpg', width: 1200, height: 630, alt: 'The Chosen Quest title screen' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'The Chosen Quest Case Study | Ryan Webb',
     description:
       'A human-directed, AI-assisted redesign spanning gameplay systems, interface design, testing, and release preparation.',
-    images: ['/projects/the-chosen-quest/title-screen.webp'],
+    images: ['/generated/social/the-chosen-quest.jpg'],
   },
 };
 
@@ -73,7 +73,7 @@ export default function TheChosenQuestCaseStudy() {
         </div>
       </header>
 
-      <article>
+      <article id="main-content" tabIndex={-1}>
         <header className="case-hero section-shell">
           <p className="case-label">AI collaboration case study · Active private beta</p>
           <div className="case-hero-grid">
@@ -96,13 +96,13 @@ export default function TheChosenQuestCaseStudy() {
           </dl>
 
           <figure className="case-hero-media">
-            <Image
+            <ResponsiveImage
               src="/projects/the-chosen-quest/title-screen.webp"
               alt="The Chosen Quest title over a dark fantasy mountain valley with new quest and load quest controls"
               width={1440}
               height={900}
               priority
-              unoptimized
+              sizes={imageSizes.hero}
             />
             <figcaption>The Enhanced Edition establishes a painterly fantasy and restrained Art Deco direction.</figcaption>
           </figure>
@@ -180,12 +180,12 @@ export default function TheChosenQuestCaseStudy() {
             </div>
           </div>
           <figure className="case-media">
-            <Image
+            <ResponsiveImage
               src="/projects/the-chosen-quest/character-creation.webp"
               alt="Character creation interface showing race and class choices, Combat Paths, portrait, meters, statistics, and equipment"
               width={1440}
               height={900}
-              unoptimized
+              sizes={imageSizes.decision}
             />
             <figcaption>Race, class, Combat Path, portrait, and equipment information share one responsive system.</figcaption>
           </figure>
@@ -218,12 +218,12 @@ export default function TheChosenQuestCaseStudy() {
             </div>
           </div>
           <figure className="case-media">
-            <Image
+            <ResponsiveImage
               src="/projects/the-chosen-quest/rogue-combat-path-concept.webp"
               alt="Art Deco concept comparing Rogue Assassin and Skirmisher combat paths through equipment, action loops, strengths, and tradeoffs"
               width={1672}
               height={941}
-              unoptimized
+              sizes={imageSizes.decision}
             />
             <figcaption>The Rogue concept compares two starting identities through concrete play consequences.</figcaption>
           </figure>
@@ -248,12 +248,12 @@ export default function TheChosenQuestCaseStudy() {
             </p>
           </div>
           <figure className="qa-media">
-            <Image
+            <ResponsiveImage
               src="/projects/the-chosen-quest/button-states.webp"
               alt="Rendered matrix of fantasy interface button states used for visual quality checks"
               width={900}
               height={390}
-              unoptimized
+              sizes={imageSizes.decision}
             />
             <figcaption>Interaction states were treated as a system and reviewed through visual regression output.</figcaption>
           </figure>
@@ -273,15 +273,15 @@ export default function TheChosenQuestCaseStudy() {
           </div>
           <div className="case-gallery" data-reveal="stagger">
             <figure className="gallery-wide">
-              <Image src="/projects/the-chosen-quest/exploration.webp" alt="Fantasy RPG exploration interface with hero state, illustrated location, travel actions, and world map" width={1440} height={900} unoptimized />
+              <ResponsiveImage src="/projects/the-chosen-quest/exploration.webp" alt="Fantasy RPG exploration interface with hero state, illustrated location, travel actions, and world map" width={1440} height={900} sizes={imageSizes.gallery} />
               <figcaption>Exploration keeps hero state, location context, actions, and map information visible together.</figcaption>
             </figure>
             <figure className="gallery-wide">
-              <Image src="/projects/the-chosen-quest/combat.webp" alt="Combat interface featuring a shadow dragon, enemy information, player actions, battle log, hero rail, and map" width={1440} height={900} unoptimized />
+              <ResponsiveImage src="/projects/the-chosen-quest/combat.webp" alt="Combat interface featuring a shadow dragon, enemy information, player actions, battle log, hero rail, and map" width={1440} height={900} sizes={imageSizes.gallery} />
               <figcaption>Combat combines illustrated encounters with readable threat, resource, action, and battle-log information.</figcaption>
             </figure>
             <figure className="gallery-tall">
-              <Image src="/projects/the-chosen-quest/inventory.webp" alt="Dark fantasy inventory listing equipment with path, style, gold, relic, and return controls" width={760} height={720} unoptimized />
+              <ResponsiveImage src="/projects/the-chosen-quest/inventory.webp" alt="Dark fantasy inventory listing equipment with path, style, gold, relic, and return controls" width={760} height={720} sizes={imageSizes.tall} />
               <figcaption>Inventory exposes origin path, current style, equipment state, relics, and actionable gear information.</figcaption>
             </figure>
           </div>

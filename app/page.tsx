@@ -1,4 +1,4 @@
-import Image from 'next/image';
+import ResponsiveImage, { imageSizes } from './responsive-image';
 import ThemeToggle from './theme-toggle';
 
 const clientSites = [
@@ -151,7 +151,7 @@ export default function Home() {
           Designing connections that work
         </div>
 
-        <h1>
+        <h1 id="main-content" tabIndex={-1}>
           I design thoughtful digital experiences <em>and build them.</em>
         </h1>
 
@@ -213,13 +213,12 @@ export default function Home() {
             className="product-visual product-visual--applykit"
             href="/work/applykit/"
           >
-            <Image
+            <ResponsiveImage
               src="/projects/applykit-overview.webp"
               alt="ApplyKit macOS workspace showing saved jobs, application details, and an explainable 88-point fit score"
               width={800}
               height={450}
-              loading="lazy"
-              unoptimized
+              sizes={imageSizes.feature}
             />
             <span className="project-number">01 / Owned product</span>
           </a>
@@ -251,13 +250,12 @@ export default function Home() {
             className="product-visual product-visual--quest"
             href="/work/the-chosen-quest/"
           >
-            <Image
+            <ResponsiveImage
               src="/projects/the-chosen-quest/character-creation.webp"
               alt="The Chosen Quest character creation interface showing race, class, Combat Path, portrait, statistics, and equipment choices"
-              width={800}
-              height={500}
-              loading="lazy"
-              unoptimized
+              width={1440}
+              height={900}
+              sizes={imageSizes.feature}
             />
             <span className="project-number">02 / Independent case study</span>
           </a>
@@ -290,13 +288,12 @@ export default function Home() {
             className="product-visual product-visual--josh"
             href="/work/josh-riessen/"
           >
-            <Image
+            <ResponsiveImage
               src="/projects/josh-riessen/launched-homepage.jpg"
               alt="Josh Riessen’s launched dark portfolio homepage with oversized Fashion, Art, Creative, About, and Contact headings"
               width={1280}
               height={720}
-              loading="lazy"
-              unoptimized
+              sizes={imageSizes.feature}
             />
             <span className="project-number">03 / Collaborative website</span>
           </a>
@@ -346,13 +343,12 @@ export default function Home() {
               aria-label={`Visit ${site.title}`}
             >
               <div className="client-card-media">
-                <Image
+                <ResponsiveImage
                   src={site.image}
                   alt={site.alt}
                   width={site.width}
                   height={site.height}
-                  loading="lazy"
-                  unoptimized
+                  sizes={imageSizes.client}
                 />
                 <span className="client-number">{site.number}</span>
               </div>
@@ -385,13 +381,12 @@ export default function Home() {
             <figure className={`archive-card ${design.tone}`} key={design.title}>
               <div className="archive-browser">
                 <div className="browser-bar" aria-hidden="true"><i /><i /><i /></div>
-                <Image
+                <ResponsiveImage
                   src={design.image}
                   alt={`${design.title} website design`}
                   width={design.width}
                   height={design.height}
-                  loading="lazy"
-                  unoptimized
+                  sizes={imageSizes.archive}
                 />
               </div>
               <figcaption>

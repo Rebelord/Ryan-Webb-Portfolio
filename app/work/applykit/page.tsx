@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import Image from 'next/image';
+import ResponsiveImage, { imageSizes } from '../../responsive-image';
 import Link from 'next/link';
 import ThemeToggle from '../../theme-toggle';
 import NextProject from '../next-project';
@@ -14,14 +14,14 @@ export const metadata: Metadata = {
     description:
       'A native macOS product built around calm workflow, explainable scoring, and local data ownership.',
     url: '/work/applykit/',
-    images: ['/projects/applykit/product-overview.webp'],
+    images: [{ url: '/generated/social/applykit.jpg', width: 1200, height: 630, alt: 'ApplyKit desktop workspace' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'ApplyKit Case Study | Ryan Webb',
     description:
       'A native macOS product built around calm workflow, explainable scoring, and local data ownership.',
-    images: ['/projects/applykit/product-overview.webp'],
+    images: ['/generated/social/applykit.jpg'],
   },
 };
 
@@ -103,7 +103,7 @@ export default function ApplyKitCaseStudy() {
         </div>
       </header>
 
-      <article>
+      <article id="main-content" tabIndex={-1}>
         <header className="case-hero section-shell">
           <p className="case-label">Independent product case study · Working v1.0</p>
           <div className="case-hero-grid">
@@ -126,13 +126,13 @@ export default function ApplyKitCaseStudy() {
           </dl>
 
           <figure className="case-hero-media applykit-media">
-            <Image
+            <ResponsiveImage
               src="/projects/applykit/product-overview.webp"
               alt="ApplyKit shown in a desktop mockup with a selected product-design role, application details, and explainable fit analysis"
               width={1200}
               height={800}
               priority
-              unoptimized
+              sizes={imageSizes.hero}
             />
             <figcaption>The refined ApplyKit workspace, presented with demonstration data rather than the private live tracker.</figcaption>
           </figure>
@@ -157,22 +157,22 @@ export default function ApplyKitCaseStudy() {
           </div>
           <div className="case-gallery applykit-gallery applykit-onboarding-gallery" data-reveal="stagger">
             <figure>
-              <Image
+              <ResponsiveImage
                 src="/projects/applykit/welcome.webp"
                 alt="ApplyKit welcome screen guiding a new user to set up the search profile used for fit scoring"
                 width={1280}
                 height={800}
-                unoptimized
+                sizes={imageSizes.gallery}
               />
               <figcaption>The welcome state explains why a search profile matters before asking for setup.</figcaption>
             </figure>
             <figure>
-              <Image
+              <ResponsiveImage
                 src="/projects/applykit/empty-library.webp"
                 alt="ApplyKit empty job library with options to import a job from a URL or create one manually"
                 width={1280}
                 height={800}
-                unoptimized
+                sizes={imageSizes.gallery}
               />
               <figcaption>The empty library turns a blank workspace into two clear ways to add the first role.</figcaption>
             </figure>
@@ -212,22 +212,22 @@ export default function ApplyKitCaseStudy() {
             </div>
             <div className="case-gallery applykit-gallery applykit-fit-gallery" data-reveal="stagger">
               <figure>
-                <Image
+                <ResponsiveImage
                   src="/projects/applykit/job-detail.webp"
                   alt="ApplyKit job detail workspace with a selected product-design role and matched, missing, and avoided fit terms"
                   width={1280}
                   height={800}
-                  unoptimized
+                  sizes={imageSizes.gallery}
                 />
                 <figcaption>A strong-match result keeps the score and its supporting evidence beside the working record.</figcaption>
               </figure>
               <figure>
-                <Image
+                <ResponsiveImage
                   src="/projects/applykit/weak-match.webp"
                   alt="ApplyKit weak-match state explaining missing and avoided terms behind a lower fit score"
                   width={1280}
                   height={800}
-                  unoptimized
+                  sizes={imageSizes.gallery}
                 />
                 <figcaption>A weak-match state makes the gaps and exclusions behind a lower score equally visible.</figcaption>
               </figure>
@@ -253,12 +253,12 @@ export default function ApplyKitCaseStudy() {
             </div>
           </div>
           <figure className="case-media applykit-media">
-            <Image
+            <ResponsiveImage
               src="/projects/applykit/search-profile.webp"
               alt="ApplyKit Search Profile reference with target titles, required skills, preferred skills, avoided terms, salary, location, and remote preference"
               width={1100}
               height={1306}
-              unoptimized
+              sizes={imageSizes.decision}
             />
             <figcaption>The search profile exposes the inputs behind every score.</figcaption>
           </figure>
@@ -289,12 +289,12 @@ export default function ApplyKitCaseStudy() {
             </div>
           </div>
           <figure className="case-media applykit-media">
-            <Image
+            <ResponsiveImage
               src="/projects/applykit/interview-detail.webp"
               alt="ApplyKit job detail reference showing an Interview status with round, date, interviewers, type, and preparation notes using demonstration data"
               width={1100}
               height={1340}
-              unoptimized
+              sizes={imageSizes.decision}
             />
             <figcaption>Stage-specific fields keep interview preparation in the application’s existing context.</figcaption>
           </figure>
@@ -315,19 +315,19 @@ export default function ApplyKitCaseStudy() {
           </div>
           <div className="case-gallery applykit-gallery" data-reveal="stagger">
             <figure>
-              <Image src="/projects/applykit/filtered-view.webp" alt="ApplyKit job list filtered by application status while retaining the selected job detail" width={1280} height={800} unoptimized />
+              <ResponsiveImage src="/projects/applykit/filtered-view.webp" alt="ApplyKit job list filtered by application status while retaining the selected job detail" width={1280} height={800} sizes={imageSizes.gallery} />
               <figcaption>Filtering narrows the list without removing the selected role’s working context.</figcaption>
             </figure>
             <figure>
-              <Image src="/projects/applykit/bulk-selection.webp" alt="ApplyKit bulk-selection workspace summarizing three selected roles, their status mix, collective fit, and available actions" width={1280} height={800} unoptimized />
+              <ResponsiveImage src="/projects/applykit/bulk-selection.webp" alt="ApplyKit bulk-selection workspace summarizing three selected roles, their status mix, collective fit, and available actions" width={1280} height={800} sizes={imageSizes.gallery} />
               <figcaption>The refined bulk view summarizes the selection before exposing changes across multiple records.</figcaption>
             </figure>
             <figure>
-              <Image src="/projects/applykit/add-job.webp" alt="ApplyKit Add Job reference with role details, status, description, notes, and follow-up controls" width={1100} height={1306} unoptimized />
+              <ResponsiveImage src="/projects/applykit/add-job.webp" alt="ApplyKit Add Job reference with role details, status, description, notes, and follow-up controls" width={1100} height={1306} sizes={imageSizes.tall} />
               <figcaption>Focused entry supports manual details alongside URL-based draft import.</figcaption>
             </figure>
             <figure>
-              <Image src="/projects/applykit/settings.webp" alt="ApplyKit Settings reference showing export, backup, import, reminder, appearance, and local-storage information" width={1100} height={1344} unoptimized />
+              <ResponsiveImage src="/projects/applykit/settings.webp" alt="ApplyKit Settings reference showing export, backup, import, reminder, appearance, and local-storage information" width={1100} height={1344} sizes={imageSizes.tall} />
               <figcaption>Data controls make backup, migration, reminders, and local storage visible.</figcaption>
             </figure>
           </div>

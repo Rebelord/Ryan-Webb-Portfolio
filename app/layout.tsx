@@ -20,10 +20,12 @@ export const metadata: Metadata = {
     'Front-End Developer focused on UI and design systems',
   ],
   alternates: { canonical: '/' },
+  icons: { icon: { url: '/favicon.svg', type: 'image/svg+xml' } },
   openGraph: {
     title: 'Ryan Webb | Design Engineer, Senior UX/UI Designer & Front-End Developer',
     description: 'Thoughtful, accessible digital products built across UX/UI design and front-end development.',
     type: 'website',
+    url: '/',
     images: [{ url: '/og.jpg', width: 1200, height: 630, alt: 'Ryan Webb | Designer & Developer' }],
   },
   twitter: {
@@ -70,6 +72,7 @@ export default function RootLayout({
         <script dangerouslySetInnerHTML={{ __html: themeInitializationScript }} />
       </head>
       <body>
+        <a className="skip-link" href="#main-content">Skip to content</a>
         {children}
         <RevealOnScroll />
         <AnalyticsConsent />

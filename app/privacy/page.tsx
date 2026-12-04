@@ -24,7 +24,7 @@ export default function PrivacyPage() {
         </div>
       </header>
 
-      <article className="privacy-content">
+      <article className="privacy-content" id="main-content" tabIndex={-1}>
         <p className="eyebrow">Privacy</p>
         <h1>Your visit, your choice.</h1>
         <p className="privacy-lead">
