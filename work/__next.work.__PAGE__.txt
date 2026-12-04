@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[1477,["477","static/chunks/477-ae559b2d0d314cfe.js","246","static/chunks/app/work/page-73af0156136dea62.js"],""]
+3:I[5921,[],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"section-shell utility-page","id":"main-content","tabIndex":-1,"children":[["$","meta",null,{"httpEquiv":"refresh","content":"0;url=/#work"}],["$","h1",null,{"children":"Selected work"}],["$","$L2",null,{"className":"text-link","href":"/#work","children":["View selected work ",["$","span",null,{"aria-hidden":"true","children":"→"}]]}]]}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"95N_1yDHN45hsGdifHCLU"}
+5:null

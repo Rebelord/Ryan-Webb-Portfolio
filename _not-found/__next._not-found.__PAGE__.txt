@@ -1,0 +1,7 @@
+1:"$Sreact.fragment"
+2:I[1477,["477","static/chunks/477-ae559b2d0d314cfe.js","345","static/chunks/app/not-found-e6722014f9c6a8bd.js"],""]
+3:I[2242,["974","static/chunks/app/page-1a48d3f159935c8f.js"],"default"]
+4:I[5921,[],"OutletBoundary"]
+5:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[[["$","header",null,{"className":"privacy-header section-shell","children":[["$","$L2",null,{"className":"brand","href":"/","aria-label":"Ryan Webb, home","children":[["$","span",null,{"className":"brand-mark","children":"RW"}],["$","span",null,{"children":"Ryan Webb"}]]}],["$","div",null,{"className":"header-actions","children":["$","$L3",null,{}]}]]}],["$","main",null,{"className":"section-shell utility-page","id":"main-content","tabIndex":-1,"children":[["$","p",null,{"className":"eyebrow","children":"404"}],["$","h1",null,{"children":"Page not found."}],["$","p",null,{"children":"The page may have moved or the address may have changed."}],["$","div",null,{"className":"utility-links","children":[["$","$L2",null,{"className":"text-link","href":"/","children":["Back to home ",["$","span",null,{"aria-hidden":"true","children":"→"}]]}],["$","$L2",null,{"className":"text-link","href":"/#work","children":["View selected work ",["$","span",null,{"aria-hidden":"true","children":"→"}]]}]]}]]}]],null,["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"95N_1yDHN45hsGdifHCLU"}
+6:null
